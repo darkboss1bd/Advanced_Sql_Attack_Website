@@ -1,7 +1,7 @@
 # Advanced_Sql_Attack_Website
 Automatic SQL Attack Tools
 
-(![image](https://i.postimg.cc/jSmPfczr/sql.png)
+(![image](https://i.postimg.cc/7LzSDRff/Ad.png)
 
 # Install Command
 ```bash
@@ -12,12 +12,15 @@ python Advanced_Sql_Attack_Website.py
 ```
 # Instruction:
 ```bash
-# Scan a single URL
-python Advanced_Sql_Attack_Website.py -u "http://example.com/page.php?id=1"
+# Direct run
+python Advanced_Sql_Attack_Website.py
 
-# Scan multiple URLs from a file
+# Single URL scan
+python Advanced_Sql_Attack_Website.py -u "http://example.com/test.php?id=1"
+
+# Multiple URL scan from file
 python Advanced_Sql_Attack_Website.py -f targets.txt
 
-# Interactive mode
-python Advanced_Sql_Attack_Website.py
+# Interactive shell
+python Advanced_Sql_Attack_Website.py -u "http://example.com/test.php?id=1" -p "id" --shell
 ```
